@@ -1,0 +1,141 @@
+/* *** *** Global CSS *** *** */
+:root {
+    --stock-tech-color: #5A1093;
+    --stock-tech-gray: #393939;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+body {
+    direction: rtl;
+}
+
+/* section-1 */
+.logoAr {
+    width: 10rem;
+}
+
+.mainSectionBg {
+    background-image: url('../images/mainSectionBg.png');
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    box-shadow: inset 1000px 1000px 1000px rgba(90, 16, 147, .1);
+}
+.section1_2ndRow h1 {
+    font-size: 4rem;
+    color: var(--stock-tech-color);
+}
+
+.section1_2ndRow p {
+    font-size: 2rem;
+    color: var(--stock-tech-gray);
+}
+
+/* section-1 */
+/* section-2 */
+.section-2_1stRow p {
+    font-size: 1.2rem;
+    line-height: 40px;
+    font-weight: 500;
+}
+
+.section-2_2ndRow h2 {
+    font-size: 4rem;
+    color: var(--stock-tech-color);
+}
+
+.section-2_2ndRow p {
+    font-size: 2rem;
+}
+
+.section-2_3rdRow .circleBg {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    background-color: var(--stock-tech-color);
+}
+
+.section-2_3rdRow p {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-top: .8rem;
+}
+.section-2_3rdRow .circleBg ._1Pic {
+    width: 4.5rem;
+    height: 7rem;
+}
+.section-2_3rdRow .circleBg ._2Pic {
+    width: 6rem;
+    height: 7rem;
+}
+.section-2_3rdRow .circleBg ._3Pic {
+    width: 4.5rem;
+    height: 7rem;
+}
+/* section-2 */
+/* section-3 */
+.section3Bg {
+    background-image: url('../images/section3Banner.png');
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    box-shadow: inset 1000px 1000px 1000px rgba(90, 16, 147, .1);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.section-3_1stRow ._3Pic{
+    width: 12rem;
+    height: 3rem;
+}
+.section-3_1stRow ._2Pic{
+    width: 12rem;
+    height: 2rem;
+}
+.section-3_1stRow ._1Pic{
+    width: 5rem;
+    height: 6rem;
+}
+
+.section-3_2ndRow h3 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.section-3_2ndRow p {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.section-3_2ndRow a {
+    background-color: var(--stock-tech-color);
+    border: 01px solid transparent;
+    color: white;
+}
+.section-3_2ndRow a:hover {
+    background-color: rgba(90, 16, 147, .8);
+    border: 01px solid rgba(90, 16, 147, 1);
+    color: white;
+}
+/* section-3 */
+/* section-4 */
+.verifiedCon {
+    width: 15rem;
+    height: 15rem;
+    background-color: #F6F6F6;
+}
+/* section-4 */
+/* footer */
+.footer-bg {
+    background-color: #383B4A !important;
+}
+
+footer p {
+    font-size: .9rem !important;
+}
+/* footer */

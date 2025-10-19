@@ -1,0 +1,50 @@
+/* *** Extra small Breakpoint *** */
+@media screen and (max-width: 576px) {
+    .mainSectionBg {
+        background-size: cover;
+    }
+    .section-2_2ndRow h2 {
+        font-size: 3rem;
+    }
+    .section3Bg {
+        background-size: cover;
+    }
+}
+
+
+/* *** sm = Small Breakpoint *** */
+@media screen and (min-width: 577px) and (max-width: 768px) {
+    .mainSectionBg {
+        background-size: cover;
+    }
+    .section-2_2ndRow h2 {
+        font-size: 3rem;
+    }
+    .section3Bg {
+        background-size: cover;
+    }
+}
+
+
+/* *** md = Medium Breakpoint *** */
+@media screen and (min-width: 768px) and (max-width: 992px) {
+
+}
+
+
+/* *** lg = Large Breakpoint *** */
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+
+}
+
+
+/* *** xl = Extra Large Breakpoint *** */
+@media screen and (min-width: 1200px) and (max-width: 1400px) {
+
+}
+
+
+/* *** xxl = Extra Extra Large Breakpoint *** */
+@media screen and (min-width: 1400px) {
+
+}

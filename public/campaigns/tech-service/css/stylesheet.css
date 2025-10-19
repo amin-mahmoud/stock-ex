@@ -1,0 +1,143 @@
+/* *** *** Global CSS *** *** */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Roboto", sans-serif; */
+}
+
+body {
+    direction: rtl;
+}
+
+/* *** nav *** */
+.navbar .logo {
+    width: 2.2rem;
+}
+
+.navbar .logoTxt {
+    width: 14rem;
+}
+
+.navbar .nav-item a {
+    color: #2A2682;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.navbar .active {
+    border-bottom: 4px solid #2A2682;
+}
+
+/* *** nav *** */
+/* *** landing-section-1 *** */
+.landing-section-1 .mainImg {
+    width: 32rem;
+}
+
+.landing-section-1 .yellowUnderline {
+    width: 12rem;
+}
+
+/* *** landing-section-1 *** */
+
+/* *** landing-section-2 *** */
+.landing-section-2 {
+    background-color: #F7F7F7;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.landing-section-2 .crdText span {
+    font-size: 14px;
+}
+
+/* *** landing-section-2 *** */
+/* *** landing-section-3 *** */
+.landing-section-3 {
+    background-color: white;
+}
+
+.landing-section-3 .form-control {
+    background-color: white;
+}
+
+.landing-section-3 .form-control:focus {
+    box-shadow: 0 0 0 2px rgba(42, 38, 130, 1);
+}
+
+.landing-section-3 .submitBtn {
+    background-color: rgba(42, 38, 130, 1);
+}
+
+.landing-section-3 .submitBtn:active {
+    border: 1px solid rgba(42, 38, 130, 1);
+    color: black !important;
+}
+
+/* *** landing-section-3 *** */
+/* *** footer *** */
+.footer {
+    background-color: #121936;
+}
+
+.footer .logo {
+    width: 3rem;
+}
+
+.footer .logoTxt {
+    width: 14rem;
+}
+
+.backToTop:hover {
+    cursor: pointer;
+}
+
+/* *** footer *** */
+
+
+/* Owl Carousel */
+.owl-carousel.loop {
+    position: relative;
+}
+
+.owl-carousel .owl-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Whatsapp Button */
+.whatsapp-con {
+    position: fixed;
+    width: 5rem;
+    height: 5rem;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background-color: #2BB741;
+    animation: moveUpDown 4s infinite alternate;
+    cursor: pointer;
+}
+
+.whatsapp-btn {
+    width: 4rem;
+    height: 4rem;
+}
+
+@keyframes moveUpDown {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Whatsapp Button */
